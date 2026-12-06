@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi there! 👋 I'm Shahana Babu
 
-<!--
-**shahanababu99-del/shahanababu99-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 IT Undergraduate | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+🎓 BSc (Hons) in Information Technology – SLIIT, Sri Lanka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an enthusiastic IT undergraduate passionate about software development, web technologies, and building practical applications.
+
+### 🚀 About Me
+
+- 🎓 Currently pursuing my IT degree at SLIIT
+- 💻 Interested in Full Stack Development
+- 🌱 Continuously learning new technologies
+- 🎯 Working towards becoming a professional Software Developer
+- 🤝 Interested in internship opportunities and collaborative projects
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+- Python (Basic)
+
+**Frontend Development**
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Backend Development**
+- Java Spring Boot
+- REST APIs
+
+**Database**
+- MySQL
+- MongoDB
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Postman
+
+### 📂 Featured Projects
+
+**RideLink – Microservices Project**
+- Academic group project
+- Working with Java Spring Boot and REST APIs
+- Exploring microservices architecture
+
+### 📚 Currently Learning
+
+- Advanced Java
+- Full Stack Development
+- React.js
+- Cloud Computing
+- Data Analytics
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/shahanababu99-del
+
+---
+
+⭐ *Thanks for visiting my GitHub profile!*
