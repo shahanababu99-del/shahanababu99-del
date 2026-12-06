@@ -59,7 +59,9 @@ I'm an enthusiastic IT undergraduate passionate about software development, web 
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/shahanababu99-del
+## 📊 My GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shahanababu99-del&show_icons=true&theme=tokyonight)
 ---
 
 ⭐ *Thanks for visiting my GitHub profile!*
